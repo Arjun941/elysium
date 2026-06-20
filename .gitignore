@@ -1,0 +1,30 @@
+# Agentic files
+.agents/
+claude.d/
+.claude/
+implementation_plan.md
+task.md
+walkthrough.md
+stat_doc.md
+
+# Node / Frontend dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+.vite/
+.nuxt/
+.vercel/
+
+# Rust / WASM builds
+/sim/target/
+/sim/pkg/
+**/*.rs.bk
+Cargo.lock
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
